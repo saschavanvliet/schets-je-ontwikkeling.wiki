@@ -1,1 +1,7 @@
-Als je een idee hebt van waar ongeveer wat moet komen te staan, pak je een aantal nieuwe vellen waar je een aantal ideeën (minstens drie) voor een praatplaat op tekent. Je gaat nu van een schematische vorm naar een metafoor. Bekijk eens deze voorbeelden van metaforen om op ideeën te komen: hoe zie je de afgelopen periode en hoe kijk je naar de toekomst?
+Nadat ik een idee had van wat ik ongeveer op mijn praatplaat wilde tonen, ging ik aan het werk. Ik pakte papier op A3 formaat en ik begon schetsen te tekenen in de vorm van een soort verhaaltje. Dit verhaal ging over mijzelf en ik heb een metafoor erin verwerkt. De metafoor was eigenlijk dat het voelde alsof ik een beetje in het diepe werd gegooid met het aantal informatie wat we kregen. Daarnaast moesten we veel zelf doen en ik voelde me een beetje neergeslagen. 
+
+![IMG_7456](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/f57c1220-2965-48f3-9154-27ea3af959a6)
+> 
+![IMG_7458](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/4fd3f04e-5afb-49e7-b68b-d0b125578a9c)
+![IMG_7459](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/388e4b83-fd6c-442c-9ca4-0167a6855fde)
+![IMG_7460](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/4759c9d1-a024-4368-beb0-e0401fb21833)
