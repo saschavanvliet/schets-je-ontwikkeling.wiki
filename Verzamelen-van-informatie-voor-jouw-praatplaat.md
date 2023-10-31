@@ -25,4 +25,6 @@ Vervolgens moest je een paar van deze uitgangspunten op post-its schrijven/uitte
 
 De reden dat ik heb gekozen voor deze vragen is omdat er focus wordt gelegd op het begin, het heden, maar ook op de toekomst. Dit is handig wanneer je een tijdlijn wil maken met je proces binnen de opleiding. 
 
+Zie hier het desbetreffende schema:
+
 ![IMG_7453](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/3a1b5cd1-cc62-4c33-a9b1-b0b794585d6f)
