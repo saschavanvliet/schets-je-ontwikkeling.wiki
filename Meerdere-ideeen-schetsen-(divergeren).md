@@ -1,4 +1,6 @@
-Nadat ik een idee had van wat ik ongeveer op mijn praatplaat wilde tonen, ging ik aan het werk. Ik pakte papier op A3 formaat en ik begon schetsen te tekenen in de vorm van een soort verhaaltje. Dit verhaal ging over mijzelf en ik heb een metafoor erin verwerkt. De metafoor was eigenlijk dat het voelde alsof ik een beetje in het diepe werd gegooid met het aantal informatie wat we kregen. Daarnaast moesten we veel zelf doen en ik voelde me een beetje neergeslagen. 
+Nadat ik een idee had van wat ik ongeveer op mijn praatplaat wilde tonen, ging ik aan het werk. Ik pakte papier op A3 formaat en ik begon schetsen te maken in de vorm van een soort verhaaltje. Dit verhaal ging over mijzelf en ik heb een metafoor erin verwerkt. De metafoor was eigenlijk dat het voelde alsof ik een beetje in het diepe werd gegooid met het aantal informatie wat we kregen. Daarnaast moesten we veel zelf doen en ik voelde me een beetje neergeslagen. Het proces van meerdere schetsen maken wordt ook wel divergeren genoemd. Hierbij worden er dus meerdere ideeen ontwikkeld in plaats van maar een. Je horizon wordt op deze manier verbreed doordat je creatiever moet zijn.
+
+Zie hier alle schetsen bij elkaar:
 
 
 ![IMG_7456](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/f57c1220-2965-48f3-9154-27ea3af959a6)
