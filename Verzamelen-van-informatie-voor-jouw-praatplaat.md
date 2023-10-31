@@ -1,3 +1,5 @@
+#### Onderwerpen praatplaat
+
 Als de eerste stap was het belangrijk om te kijken wat voor onderwerpen je aan bod wilde laten komen op je praatplaat. De onderwerpen die op jouw plaat mochten ook los staan van de studie. Wat viel jou bijvoorbeeld het meeste op als je keek naar je eigen proces? Wat kan er daarom allemaal in jouw praatplaat komen te staan? De volgende vragen kon je als voorbeeld hiervoor gebruiken:
 
 - Wat ging er goed?
@@ -11,6 +13,9 @@ Als de eerste stap was het belangrijk om te kijken wat voor onderwerpen je aan b
 - Wat zijn mogelijke obstakels (onderwerpen die je lastig lijken, je drukke bijbaan?)
 - Waar liggen kansen, waar heb je zin in?
 
+#### Onderwerpen kiezen en uitwerken
+
 Vervolgens moest je een paar van deze uitgangspunten op post-its schrijven/uittekenen. Je werd geacht om dit op een schematische manier weer te geven. Op deze manier heb je een goed overzicht van de punten die jij belangrijk vindt. Ik heb de volgende vragen bedacht (waar ik dus aan de hand van het handige schema met post-its antwoorden op heb kunnen geven):
 
-- ![](IMG_7453.jpg)
+![IMG_7453](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/b8eb20f3-6fdd-471a-ba22-81c61aed24fb)
+
