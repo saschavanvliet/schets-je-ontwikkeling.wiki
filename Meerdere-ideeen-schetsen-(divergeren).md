@@ -1,0 +1,1 @@
+Als je een idee hebt van waar ongeveer wat moet komen te staan, pak je een aantal nieuwe vellen waar je een aantal ideeën (minstens drie) voor een praatplaat op tekent. Je gaat nu van een schematische vorm naar een metafoor. Bekijk eens deze voorbeelden van metaforen om op ideeën te komen: hoe zie je de afgelopen periode en hoe kijk je naar de toekomst?
