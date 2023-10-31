@@ -1,1 +1,1 @@
-yuh
+Misschien zijn de pagina's hierboven niet helemaal op de goede volgorde maar op de home-pagina staat alles goed beschreven!
