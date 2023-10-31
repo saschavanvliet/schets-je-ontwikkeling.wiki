@@ -1,7 +1,7 @@
-Als je een aantal idee-schetsen hebt gemaakt, kies je er een uit -dit kan je eventueel ook in overleg met een klasgenoot doen- en werk je deze schets verder uit tot een tekening waarin je het volgende toepast:
+Nadat ik een aantal schetsen had gemaakt heb ik een aspect van een van de tekeningen gekozen ter inspiratie voor het uiteindelijke ontwerp. Vervolgens ging ik kijken naar de elementen die belangrijk waren om te implementeren. Allereerst een typo-plan. Ik heb besloten om gebruik te maken van blokletters in verschillende formaten. Blokletters zijn namelijk duidelijk te zien voor iedereen. Daarnaast heb ik in de tekening vooral analoge kleuren gebruikt. De kleuren blauw en groen zijn namelijk naast elkaar in de kleurencirkel te vinden. Ten slotte heb ik geprobeerd de visuele hierarchie duidelijk te maken door een grote duidelijke titel neer te zetten.
 
-Een typo-plan. Bedenk van tevoren welke letters je gebruikt voor welke informatie.
-Een titel
-Een kleuren-plan: bedenk van tevoren welke kleuren je gebruikt voor welke informatie.
-Kleur (maximaal twee en functioneel, volgens het kleuren-plan toegepast).
-Visuele hierarchie, bijvoorbeeld in typografie (volgens het typo-plan).
+Zie hieronder de tekening:
+
+![IMG_7455](https://github.com/saschavanvliet/schets-je-ontwikkeling/assets/144007519/26cae4ad-7a59-4567-9fb0-5668b74386a9)
+
+Het element dat ik uit een eerdere schets heb gebruikt is de tank. De tank vormt een metafoor voor het feit dat ik mij soms beschoten voel met allerlei termen en opdrachten op hetzelfde moment. De frisbees staan voor de opleiding, doordat er altijd overal kleine frisbees op de grond liggen. Daarom leek het mij leuk om dit op deze manier te implementeren. In de frisbees zijn tevens alle complementaire kleuren toegepast. Dit om een soort contrast te bieden tegenover de analoge kleuren. 
