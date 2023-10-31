@@ -1,0 +1,1 @@
+Welkom op de 'schets-je-ontwikkeling' pagina. Op deze pagina zal je zien hoe ik verschillende schetsen heb gemaakt op een verhalende manier om vervolgens op een eindontwerp te komen. Het is als frontender belangrijk om goed je ideeen op papier vorm te kunnen geven, want op deze manier kan je goed aan jezelf of aan anderen laten zien hoe een website eruit moet komen te zien.
